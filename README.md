@@ -4,6 +4,10 @@
 
 **[下载 Windows x64 便携版](https://github.com/shiyisha/Imaginary-Bookshelf/releases/latest/download/Imaginary-Bookshelf-Windows-x64.zip)**　·　[版本记录与校验值](https://github.com/shiyisha/Imaginary-Bookshelf/releases)　·　[完整使用说明](GUIDE.txt)
 
+## 升级到新版
+
+从 v1.4.0 起，点主窗口的「检查更新」，确认后会下载正式版、校验 SHA-256 并重启。只替换程序，设置、翻译日志和人理记录馆书库都会保留。使用 v1.3.2 或更早版本时，请先手动下载上方的便携包，退出旧版后解压运行一次。
+
 ## 开始跟读
 
 1. 在 Windows 电脑上用 [scrcpy](https://github.com/Genymobile/scrcpy) 投出 Android 游戏画面，保持横屏，投屏窗口不要最小化。
